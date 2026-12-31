@@ -2,7 +2,7 @@
 
 Install dependencies with `npm install`. Copy `.env.example` to `.env` and fill in your Google AI Studio key and Clerk publishable key. Supabase values are needed to save notes. Then run `npm run dev` and open the URL Vite prints.
 
-The Gemini API runs on the server. `npm run build` followed by `npm run preview` runs the built app with that endpoint locally. A static deployment of `dist/` also needs a server providing `POST /api/summary`.
+The Gemini API runs on the server. On Vercel, add `GEMINI_API_KEY` under **Project Settings → Environment Variables** and redeploy. The `api/summary.js` function handles deployed summary requests. Locally, put the key in `.env` and run `npm run dev`.
 
 ## React + Vite
 

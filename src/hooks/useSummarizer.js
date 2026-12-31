@@ -28,7 +28,7 @@ function useSummarizer() {
     } catch (err) {
       console.error("Gemini API Error:", err);
 
-      setError("Unable to generate summary. Please try again.");
+      setError(err instanceof Error ? err.message : "Unable to generate summary. Please try again.");
     } finally {
       setLoading(false);
     }
